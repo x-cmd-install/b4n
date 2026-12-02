@@ -47,12 +47,12 @@ Total: **41,529** lines of code across **313** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 12 | 0 | 2 | 0 | 37 |
-| last60d | 2026-10-02 | 4 | 21 | 0 | 2 | 0 | 85 |
-| 90d | 2026-09-02 | 6 | 28 | 0 | 2 | 0 | 119 |
-| last180d | 2026-06-04 | 14 | 69 | 0 | 3 | 0 | 291 |
-| 360d | 2025-12-06 | 31 | 153 | 0 | 3 | 0 | 618 |
-| last720d | 2024-12-11 | 54 | 229 | 0 | 3 | 0 | 1338 |
+| 30d | 2026-11-02 | 1 | 12 | 0 | 2 | 0 | 37 |
+| last60d | 2026-10-03 | 4 | 21 | 0 | 2 | 0 | 85 |
+| 90d | 2026-09-03 | 6 | 28 | 0 | 2 | 0 | 119 |
+| last180d | 2026-06-05 | 14 | 69 | 0 | 3 | 0 | 291 |
+| 360d | 2025-12-07 | 31 | 152 | 0 | 3 | 0 | 618 |
+| last720d | 2024-12-12 | 54 | 229 | 0 | 3 | 0 | 1338 |
 
 ## Release assets
 
@@ -65,6 +65,15 @@ Total: **41,529** lines of code across **313** files in the top 5 languages.
 | [b4n-1.4.0-x86_64-macos.tar.gz](https://github.com/fioletoven/b4n/releases/download/v1.4.0/b4n-1.4.0-x86_64-macos.tar.gz) | 3.7 MiB | `native/darwin/x64` |
 | [b4n-1.4.0-x86_64-windows.zip](https://github.com/fioletoven/b4n/releases/download/v1.4.0/b4n-1.4.0-x86_64-windows.zip) | 3.5 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/b4n). **4** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.4.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.4.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for b4n lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `b4n` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +83,4 @@ Install metadata for b4n lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:11:14Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:02:29Z._
