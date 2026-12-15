@@ -47,12 +47,12 @@ Total: **41,803** lines of code across **314** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 10 | 0 | 1 | 1 | 25 |
-| last60d | 2026-10-15 | 4 | 23 | 0 | 2 | 1 | 68 |
-| 90d | 2026-09-15 | 5 | 28 | 0 | 2 | 1 | 117 |
-| last180d | 2026-06-17 | 15 | 72 | 0 | 3 | 1 | 285 |
-| 360d | 2025-12-19 | 29 | 151 | 0 | 3 | 1 | 594 |
-| last720d | 2024-12-24 | 55 | 234 | 0 | 3 | 1 | 1357 |
+| 30d | 2026-11-15 | 2 | 9 | 0 | 1 | 1 | 25 |
+| last60d | 2026-10-16 | 4 | 22 | 0 | 2 | 1 | 68 |
+| 90d | 2026-09-16 | 5 | 28 | 0 | 2 | 1 | 117 |
+| last180d | 2026-06-18 | 15 | 72 | 0 | 3 | 1 | 285 |
+| 360d | 2025-12-20 | 29 | 151 | 0 | 3 | 1 | 594 |
+| last720d | 2024-12-25 | 55 | 234 | 0 | 3 | 1 | 1357 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for b4n lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:21:52Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:06:11Z._
