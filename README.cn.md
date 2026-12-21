@@ -14,15 +14,15 @@ x install b4n
 
 ## 代码洞察
 
-合计: **42,026** 行代码（覆盖前 5 种语言、共 **315** 个文件）。
+合计: **42,040** 行代码（覆盖前 5 种语言、共 **315** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 40,899 | 107 | 6,802 | 297 |
+| Rust | 40,913 | 107 | 6,805 | 297 |
 | Yaml | 875 | 17 | 27 | 7 |
 | Toml | 237 | 0 | 20 | 8 |
 | Dockerfile | 15 | 0 | 8 | 1 |
-| Markdown | 0 | 672 | 370 | 2 |
+| Markdown | 0 | 673 | 370 | 2 |
 
 ## 源代码
 
@@ -31,39 +31,39 @@ x install b4n
 
 ## 发布
 
-- **最新版本**: `v1.5.0` (2026-12-06)
-- **最近提交**: 2026-12-16
+- **最新版本**: `v1.6.0` (2026-12-20)
+- **最近提交**: 2026-12-20
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 115 · **Fork**: 2 · **开放 issue**: 4 · **贡献者**: 2
+- **Star**: 116 · **Fork**: 2 · **开放 issue**: 4 · **贡献者**: 2
 
 ## 累计统计
 
-- **发布数**: 55 · **已合并 PR**: 235 · **开放 PR**: 0 · **已关闭 issue**: 3 · **开放 issue**: 1 · **提交数**: 1362
+- **发布数**: 56 · **已合并 PR**: 236 · **开放 PR**: 0 · **已关闭 issue**: 4 · **开放 issue**: 0 · **提交数**: 1367
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 9 | 0 | 0 | 1 | 20 |
-| last60d | 2026-10-21 | 3 | 20 | 0 | 2 | 1 | 63 |
-| 90d | 2026-09-21 | 5 | 29 | 0 | 2 | 1 | 120 |
-| last180d | 2026-06-23 | 14 | 71 | 0 | 3 | 1 | 269 |
-| 360d | 2025-12-25 | 29 | 150 | 0 | 3 | 1 | 573 |
-| last720d | 2024-12-30 | 55 | 235 | 0 | 3 | 1 | 1362 |
+| 30d | 2026-11-21 | 2 | 10 | 0 | 1 | 0 | 24 |
+| last60d | 2026-10-22 | 4 | 21 | 0 | 3 | 0 | 67 |
+| 90d | 2026-09-22 | 6 | 30 | 0 | 3 | 0 | 124 |
+| last180d | 2026-06-24 | 15 | 72 | 0 | 4 | 0 | 273 |
+| 360d | 2025-12-26 | 30 | 150 | 0 | 4 | 0 | 577 |
+| last720d | 2024-12-31 | 56 | 236 | 0 | 4 | 0 | 1366 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [b4n-1.5.0-aarch64-linux.tar.gz](https://github.com/fioletoven/b4n/releases/download/v1.5.0/b4n-1.5.0-aarch64-linux.tar.gz) | 4.0 MiB | `native/linux/arm64` |
-| [b4n-1.5.0-aarch64-macos.tar.gz](https://github.com/fioletoven/b4n/releases/download/v1.5.0/b4n-1.5.0-aarch64-macos.tar.gz) | 3.5 MiB | `native/darwin/arm64` |
-| [b4n-1.5.0-aarch64-windows.zip](https://github.com/fioletoven/b4n/releases/download/v1.5.0/b4n-1.5.0-aarch64-windows.zip) | 3.4 MiB | `native/win/arm64` |
-| [b4n-1.5.0-x86_64-linux.tar.gz](https://github.com/fioletoven/b4n/releases/download/v1.5.0/b4n-1.5.0-x86_64-linux.tar.gz) | 4.1 MiB | `native/linux/x64` |
-| [b4n-1.5.0-x86_64-macos.tar.gz](https://github.com/fioletoven/b4n/releases/download/v1.5.0/b4n-1.5.0-x86_64-macos.tar.gz) | 3.7 MiB | `native/darwin/x64` |
-| [b4n-1.5.0-x86_64-windows.zip](https://github.com/fioletoven/b4n/releases/download/v1.5.0/b4n-1.5.0-x86_64-windows.zip) | 3.5 MiB | `native/win/x64` |
+| [b4n-1.6.0-aarch64-linux.tar.gz](https://github.com/fioletoven/b4n/releases/download/v1.6.0/b4n-1.6.0-aarch64-linux.tar.gz) | 4.0 MiB | `native/linux/arm64` |
+| [b4n-1.6.0-aarch64-macos.tar.gz](https://github.com/fioletoven/b4n/releases/download/v1.6.0/b4n-1.6.0-aarch64-macos.tar.gz) | 3.5 MiB | `native/darwin/arm64` |
+| [b4n-1.6.0-aarch64-windows.zip](https://github.com/fioletoven/b4n/releases/download/v1.6.0/b4n-1.6.0-aarch64-windows.zip) | 3.4 MiB | `native/win/arm64` |
+| [b4n-1.6.0-x86_64-linux.tar.gz](https://github.com/fioletoven/b4n/releases/download/v1.6.0/b4n-1.6.0-x86_64-linux.tar.gz) | 4.1 MiB | `native/linux/x64` |
+| [b4n-1.6.0-x86_64-macos.tar.gz](https://github.com/fioletoven/b4n/releases/download/v1.6.0/b4n-1.6.0-x86_64-macos.tar.gz) | 3.7 MiB | `native/darwin/x64` |
+| [b4n-1.6.0-x86_64-windows.zip](https://github.com/fioletoven/b4n/releases/download/v1.6.0/b4n-1.6.0-x86_64-windows.zip) | 3.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ b4n 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:37:50Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:18:50Z._
