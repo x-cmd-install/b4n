@@ -14,15 +14,15 @@ x install b4n
 
 ## Code insight
 
-Total: **42,040** lines of code across **315** files in the top 5 languages.
+Total: **42,035** lines of code across **315** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 40,913 | 107 | 6,805 | 297 |
+| Rust | 40,908 | 107 | 6,804 | 297 |
 | Yaml | 875 | 17 | 27 | 7 |
 | Toml | 237 | 0 | 20 | 8 |
 | Dockerfile | 15 | 0 | 8 | 1 |
-| Markdown | 0 | 673 | 370 | 2 |
+| Markdown | 0 | 676 | 373 | 2 |
 
 ## Source
 
@@ -32,7 +32,7 @@ Total: **42,040** lines of code across **315** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.6.0` (2026-12-20)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-23
 - **Assets in release**: 6
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **42,040** lines of code across **315** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 236 · **Open PRs**: 0 · **Closed issues**: 4 · **Open issues**: 0 · **Commits**: 1367
+- **Releases**: 56 · **Merged PRs**: 237 · **Open PRs**: 0 · **Closed issues**: 4 · **Open issues**: 0 · **Commits**: 1369
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 9 | 0 | 1 | 0 | 24 |
-| last60d | 2026-10-24 | 4 | 21 | 0 | 3 | 0 | 67 |
-| 90d | 2026-09-24 | 6 | 30 | 0 | 3 | 0 | 124 |
-| last180d | 2026-06-26 | 15 | 72 | 0 | 4 | 0 | 273 |
-| 360d | 2025-12-28 | 29 | 149 | 0 | 4 | 0 | 577 |
-| last720d | 2025-01-02 | 56 | 236 | 0 | 4 | 0 | 1365 |
+| 30d | 2026-11-24 | 2 | 9 | 0 | 1 | 0 | 25 |
+| last60d | 2026-10-25 | 4 | 22 | 0 | 3 | 0 | 68 |
+| 90d | 2026-09-25 | 6 | 31 | 0 | 3 | 0 | 125 |
+| last180d | 2026-06-27 | 15 | 72 | 0 | 4 | 0 | 274 |
+| 360d | 2025-12-29 | 29 | 149 | 0 | 4 | 0 | 578 |
+| last720d | 2025-01-03 | 56 | 237 | 0 | 4 | 0 | 1367 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for b4n lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:03:38Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:40:34Z._
