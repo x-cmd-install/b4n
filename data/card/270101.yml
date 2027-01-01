@@ -1,0 +1,121 @@
+about:
+  description: "Terminal user interface (TUI) for Kubernetes API written in Rust"
+  license: MIT
+  homepage: 
+  head: 732f8ba
+  archived: false
+  latestVersion: "v1.6.0"
+  latestRelease: "v1.6.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-01T07:36:10Z
+timeline:
+  created: 2024-12-30
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-20
+  lastRelease: 2026-12-20
+  lastPrerelease: 
+popularity:
+  star: 119
+  watcher: 2
+  fork: 2
+  release: 56
+  contributor: 2
+  pullRequest: 239
+  issue: 4
+language:
+  Rust: 1729591
+  Dockerfile: 618
+totalBytes: 1730209
+recent:
+  last30d:
+    since: 2026-12-02
+    release: 2
+    mergedPR: 9
+    openPR: 0
+    closedIssue: 1
+    openIssue: 0
+    commit: 24
+  last60d:
+    since: 2026-11-02
+    release: 3
+    mergedPR: 22
+    openPR: 0
+    closedIssue: 3
+    openIssue: 0
+    commit: 68
+  last90d:
+    since: 2026-10-03
+    release: 6
+    mergedPR: 31
+    openPR: 0
+    closedIssue: 3
+    openIssue: 0
+    commit: 123
+  last180d:
+    since: 2026-07-05
+    release: 14
+    mergedPR: 68
+    openPR: 0
+    closedIssue: 4
+    openIssue: 0
+    commit: 261
+  last360d:
+    since: 2026-01-06
+    release: 28
+    mergedPR: 147
+    openPR: 0
+    closedIssue: 4
+    openIssue: 0
+    commit: 582
+  last720d:
+    since: 2025-01-11
+    release: 56
+    mergedPR: 237
+    openPR: 0
+    closedIssue: 4
+    openIssue: 0
+    commit: 1370
+total:
+  release: 56
+  mergedPR: 239
+  openPR: 0
+  closedIssue: 4
+  openIssue: 0
+  commit: 1379
+---
+path: /home/runner/.x-repo/github.com/fioletoven/b4n
+collectedAt: 2027-01-01T07:36:11Z
+loc:
+  Rust:
+    code: 41064
+    comments: 105
+    blanks: 6848
+    files: 297
+  Yaml:
+    code: 875
+    comments: 17
+    blanks: 27
+    files: 7
+  Toml:
+    code: 237
+    comments: 0
+    blanks: 20
+    files: 8
+  Dockerfile:
+    code: 15
+    comments: 0
+    blanks: 8
+    files: 1
+  Markdown:
+    code: 0
+    comments: 679
+    blanks: 375
+    files: 2
+total:
+  code: 42258
+  comments: 3283
+  blanks: 7282
+  files: 315
+---
+
+---
