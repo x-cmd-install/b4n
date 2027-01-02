@@ -47,12 +47,12 @@ x install b4n
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 9 | 0 | 1 | 0 | 24 |
-| last60d | 2026-11-02 | 3 | 22 | 0 | 3 | 0 | 68 |
-| 90d | 2026-10-03 | 6 | 31 | 0 | 3 | 0 | 123 |
-| last180d | 2026-07-05 | 14 | 68 | 0 | 4 | 0 | 261 |
-| 360d | 2026-01-06 | 28 | 147 | 0 | 4 | 0 | 582 |
-| last720d | 2025-01-11 | 56 | 237 | 0 | 4 | 0 | 1370 |
+| 30d | 2026-12-03 | 2 | 9 | 0 | 1 | 0 | 24 |
+| last60d | 2026-11-03 | 3 | 22 | 0 | 3 | 0 | 68 |
+| 90d | 2026-10-04 | 6 | 31 | 0 | 3 | 0 | 123 |
+| last180d | 2026-07-06 | 14 | 67 | 0 | 4 | 0 | 261 |
+| 360d | 2026-01-07 | 28 | 147 | 0 | 4 | 0 | 582 |
+| last720d | 2025-01-12 | 56 | 237 | 0 | 4 | 0 | 1368 |
 
 ## Release 资产
 
@@ -65,6 +65,15 @@ x install b4n
 | [b4n-1.6.0-x86_64-macos.tar.gz](https://github.com/fioletoven/b4n/releases/download/v1.6.0/b4n-1.6.0-x86_64-macos.tar.gz) | 3.7 MiB | `native/darwin/x64` |
 | [b4n-1.6.0-x86_64-windows.zip](https://github.com/fioletoven/b4n/releases/download/v1.6.0/b4n-1.6.0-x86_64-windows.zip) | 3.5 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/b4n) 上共有 **6** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.6.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.6.0` | ✅ latest |
+
 ## 改进这些数据
 
 b4n 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `b4n` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -74,4 +83,4 @@ b4n 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:36:31Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:05:38Z._
