@@ -2,8 +2,8 @@
   srcname: b4n-bin
   binname: b4n-bin
   visiblename: b4n-bin
-  version: 1.4.0
-  origversion: 1.4.0-1
+  version: 1.6.0
+  origversion: 1.6.0-1
   status: newest
   summary: A terminal-based tool for browsing Kubernetes resources
   maintainers:
@@ -13,7 +13,7 @@
 - repo: homebrew
   srcname: b4n
   visiblename: b4n
-  version: 1.4.0
+  version: 1.6.0
   origversion: null
   status: newest
   summary: Terminal user interface (TUI) for Kubernetes API written in Rust
@@ -32,8 +32,8 @@
     - b4n-debuginfo
     - b4n-debugsource
   visiblename: b4n
-  version: 1.4.0
-  origversion: 1.4.0-1.1
+  version: 1.6.0
+  origversion: 1.6.0-1.1
   status: newest
   summary: Terminal user interface (TUI) for Kubernetes API written in Rust
   licenses:
@@ -44,8 +44,20 @@
   subrepo: extras
   binname: b4n
   visiblename: b4n
-  version: 1.4.0
+  version: 1.6.0
   origversion: null
   status: newest
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: b4n-bin
+  binname: b4n-bin
+  visiblename: b4n-bin
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: A terminal-based tool for browsing Kubernetes resources
+  maintainers:
+    - ahp@aur
   licenses:
     - MIT
